@@ -2,29 +2,31 @@
 Pet dictionaries
 Dmitrii Dolgov
 2/17/2026
+Prints out the pet info
 """
-
+# initializing dictionaries
 Voyager = {
+    "name":"Voyager",
     "type":"cat",
     "owner":"Bria"
 }
-
 Jack = {
+    "name":"Jack",
     "type":"dog",
     "owner":"Michael"
 }
-
-Blacky = {
-    "type": "cat",
+Buddy = {
+    "name": "Buddy",
+    "type": "dog",
     "owner": "Zack"
 }
-
 Dude = {
-    "type" : "Iguana",
+    "name" : "Dude",
+    "type" : "iguana",
     "owner" : "Alex"
 }
-
-pets = [Voyager, Jack, Blacky, Dude]
-
+# list of dictionaries
+pets = [Voyager, Jack, Buddy, Dude]
+# printing pet info 
 for petdict in pets:
-    print(petdict["owner"], petdict["type"])
+    print(f"{petdict["name"]} is {petdict["owner"]}'s {petdict["type"]}")
